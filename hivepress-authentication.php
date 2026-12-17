@@ -2,7 +2,7 @@
 /**
  * Plugin Name: HivePress Authentication
  * Description: Allow users to sign in via third-party services.
- * Requires at least: 5.0
+ * Requires at least: 5.7
  * Requires PHP: 7.4
  * Version: 1.1.5
  * Author: HivePress
